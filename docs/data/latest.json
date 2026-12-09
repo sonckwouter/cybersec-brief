@@ -1,114 +1,114 @@
 {
   "topic": "Cyber Security",
-  "generated_date": "Tuesday, December 08, 2026",
-  "generated_time_utc": "19:11",
+  "generated_date": "Wednesday, December 09, 2026",
+  "generated_time_utc": "21:53",
   "daily_theme": "Today's top cyber security updates and incident reports.",
   "items": [
     {
-      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
+      "title": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "link": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html",
       "category": "Cyber Security",
-      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents i...",
+      "summary": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the monik...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
       "category": "Cyber Security",
-      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it beli...",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and ...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
       "category": "Cyber Security",
-      "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check S...",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, ...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
+      "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
       "category": "Cyber Security",
-      "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and po...",
+      "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterd...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
+      "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
       "category": "Cyber Security",
-      "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-1435...",
+      "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discov...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
+      "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+      "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
       "category": "Cyber Security",
-      "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protecti...",
+      "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of una...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
+      "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+      "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
       "category": "Cyber Security",
-      "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automatio...",
+      "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administr...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
+      "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+      "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
       "category": "Cyber Security",
-      "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said...",
+      "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can exp...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
+      "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+      "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
       "category": "Cyber Security",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tr...",
+      "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the.NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the fla...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
       "category": "Cyber Security",
-      "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary O...",
+      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addresse...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
