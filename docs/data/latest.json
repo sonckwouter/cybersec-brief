@@ -1,7 +1,7 @@
 {
   "topic": "Cyber Security",
-  "generated_date": "Saturday, December 19, 2026",
-  "generated_time_utc": "12:51",
+  "generated_date": "Sunday, December 20, 2026",
+  "generated_time_utc": "12:57",
   "daily_theme": "Today's top cyber security updates and incident reports.",
   "items": [
     {
@@ -38,79 +38,57 @@
       ]
     },
     {
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+      "source_name": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "category": "Cyber Security",
-      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is delivered as a malicious loader ...",
+      "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among...",
       "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by BleepingComputer.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "source_name": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "category": "Cyber Security",
-      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. T...",
+      "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
       "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by BleepingComputer.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "source_name": "SecurityWeek",
+      "link": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
       "category": "Cyber Security",
-      "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security ...",
+      "summary": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on SecurityWeek.",
       "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by SecurityWeek.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "source_name": "SecurityWeek",
+      "link": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
       "category": "Cyber Security",
-      "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, ...",
+      "summary": "Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks. The post Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks appeared first on SecurityWeek.",
       "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by SecurityWeek.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "source_name": "SecurityWeek",
+      "link": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
       "category": "Cyber Security",
-      "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same s...",
+      "summary": "Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems. The post Russian Jailed in US for Role in ICS Hacking Spree appeared first on SecurityWeek.",
       "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "category": "Cyber Security",
-      "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the prox...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "category": "Cyber Security",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evide...",
-      "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by SecurityWeek.",
         "Click the link below to read the complete coverage."
       ]
     }
