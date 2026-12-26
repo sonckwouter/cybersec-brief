@@ -1,9 +1,75 @@
 {
   "topic": "Cyber Security",
-  "generated_date": "Friday, December 25, 2026",
-  "generated_time_utc": "14:23",
+  "generated_date": "Saturday, December 26, 2026",
+  "generated_time_utc": "13:52",
   "daily_theme": "Today's top cyber security updates and incident reports.",
   "items": [
+    {
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "category": "Cyber Security",
+      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, ...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "category": "Cyber Security",
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was presen...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "category": "Cyber Security",
+      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "category": "Cyber Security",
+      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 a...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "category": "Cyber Security",
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to ...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "category": "Cyber Security",
+      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer ...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
     {
       "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
       "source_name": "The Hacker News",
@@ -43,72 +109,6 @@
       "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
       "category": "Cyber Security",
       "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered li...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "category": "Cyber Security",
-      "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions ...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "category": "Cyber Security",
-      "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attac...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "category": "Cyber Security",
-      "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, whi...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "category": "Cyber Security",
-      "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, ...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "category": "Cyber Security",
-      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more tha...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "category": "Cyber Security",
-      "summary": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An a...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
