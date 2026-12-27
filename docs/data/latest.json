@@ -1,7 +1,7 @@
 {
   "topic": "Cyber Security",
-  "generated_date": "Saturday, December 26, 2026",
-  "generated_time_utc": "13:52",
+  "generated_date": "Sunday, December 27, 2026",
+  "generated_time_utc": "14:06",
   "daily_theme": "Today's top cyber security updates and incident reports.",
   "items": [
     {
@@ -27,90 +27,46 @@
       ]
     },
     {
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "source_name": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "category": "Cyber Security",
-      "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI...",
+      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
       "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by BleepingComputer.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "source_name": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
       "category": "Cyber Security",
-      "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 a...",
+      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
       "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by BleepingComputer.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "source_name": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
       "category": "Cyber Security",
-      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to ...",
+      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
       "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by BleepingComputer.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+      "source_name": "Dark Reading",
+      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
       "category": "Cyber Security",
-      "summary": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer ...",
+      "summary": "",
       "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "category": "Cyber Security",
-      "summary": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set ...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "category": "Cyber Security",
-      "summary": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhina...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
-      "category": "Cyber Security",
-      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked a...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
-      "category": "Cyber Security",
-      "summary": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday.The altered li...",
-      "key_points": [
-        "Reported by The Hacker News.",
+        "Reported by Dark Reading.",
         "Click the link below to read the complete coverage."
       ]
     }
