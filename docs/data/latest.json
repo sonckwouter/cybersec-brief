@@ -1,72 +1,116 @@
 {
   "topic": "Cyber Security",
-  "generated_date": "Sunday, December 27, 2026",
-  "generated_time_utc": "14:06",
+  "generated_date": "Monday, December 28, 2026",
+  "generated_time_utc": "17:21",
   "daily_theme": "Today's top cyber security updates and incident reports.",
   "items": [
     {
-      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "category": "Cyber Security",
-      "summary": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, ...",
+      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud acc...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
       "category": "Cyber Security",
-      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was presen...",
+      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, invo...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-      "source_name": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
       "category": "Cyber Security",
-      "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is spl...",
       "key_points": [
-        "Reported by BleepingComputer.",
+        "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-      "source_name": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
       "category": "Cyber Security",
-      "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To tha...",
       "key_points": [
-        "Reported by BleepingComputer.",
+        "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-      "source_name": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
       "category": "Cyber Security",
-      "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested fi...",
       "key_points": [
-        "Reported by BleepingComputer.",
+        "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
-      "source_name": "Dark Reading",
-      "link": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
       "category": "Cyber Security",
-      "summary": "",
+      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and...",
       "key_points": [
-        "Reported by Dark Reading.",
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "category": "Cyber Security",
+      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out whe...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "category": "Cyber Security",
+      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. Ha...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "category": "Cyber Security",
+      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "source_name": "BleepingComputer",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "category": "Cyber Security",
+      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "key_points": [
+        "Reported by BleepingComputer.",
         "Click the link below to read the complete coverage."
       ]
     }
