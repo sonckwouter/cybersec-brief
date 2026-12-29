@@ -1,116 +1,116 @@
 {
   "topic": "Cyber Security",
-  "generated_date": "Monday, December 28, 2026",
-  "generated_time_utc": "17:21",
+  "generated_date": "Tuesday, December 29, 2026",
+  "generated_time_utc": "15:30",
   "daily_theme": "Today's top cyber security updates and incident reports.",
   "items": [
     {
-      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
+      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
+      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
       "category": "Cyber Security",
-      "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud acc...",
+      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and track...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
       "category": "Cyber Security",
-      "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24, 2026, invo...",
+      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub ...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+      "title": "A Defensive Framework to Mitigate Agentic Attacks",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "category": "Cyber Security",
-      "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is spl...",
+      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and nig...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
+      "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type and Rocket Software Flaws",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
+      "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
       "category": "Cyber Security",
-      "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To tha...",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to ...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "category": "Cyber Security",
-      "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested fi...",
+      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing aut...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
       "category": "Cyber Security",
-      "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and...",
+      "summary": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now ...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
       "category": "Cyber Security",
-      "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out whe...",
+      "summary": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker ...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
       "category": "Cyber Security",
-      "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. Ha...",
+      "summary": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of the...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
       "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
       "category": "Cyber Security",
-      "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what...",
+      "summary": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went ou...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     },
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "source_name": "BleepingComputer",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
       "category": "Cyber Security",
-      "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+      "summary": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side ha...",
       "key_points": [
-        "Reported by BleepingComputer.",
+        "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
       ]
     }
