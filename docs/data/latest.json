@@ -1,114 +1,114 @@
 {
   "topic": "Cyber Security",
-  "generated_date": "Wednesday, December 30, 2026",
-  "generated_time_utc": "14:47",
+  "generated_date": "Thursday, December 31, 2026",
+  "generated_time_utc": "14:58",
   "daily_theme": "Today's top cyber security updates and incident reports.",
   "items": [
+    {
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "category": "Cyber Security",
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow ...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "category": "Cyber Security",
+      "summary": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reporte...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "category": "Cyber Security",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing eviden...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "category": "Cyber Security",
+      "summary": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519M...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+      "category": "Cyber Security",
+      "summary": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027....",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+      "category": "Cyber Security",
+      "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No login credent...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "category": "Cyber Security",
+      "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be used by a R...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "category": "Cyber Security",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Cit...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
+    {
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "source_name": "The Hacker News",
+      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "category": "Cyber Security",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026...",
+      "key_points": [
+        "Reported by The Hacker News.",
+        "Click the link below to read the complete coverage."
+      ]
+    },
     {
       "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
       "source_name": "The Hacker News",
       "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
       "category": "Cyber Security",
       "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal br...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "category": "Cyber Security",
-      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026....",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "category": "Cyber Security",
-      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "category": "Cyber Security",
-      "summary": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundati...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "category": "Cyber Security",
-      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25,...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
-      "category": "Cyber Security",
-      "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI)...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
-      "category": "Cyber Security",
-      "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights i...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "category": "Cyber Security",
-      "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and track...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-      "category": "Cyber Security",
-      "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub ...",
-      "key_points": [
-        "Reported by The Hacker News.",
-        "Click the link below to read the complete coverage."
-      ]
-    },
-    {
-      "title": "A Defensive Framework to Mitigate Agentic Attacks",
-      "source_name": "The Hacker News",
-      "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
-      "category": "Cyber Security",
-      "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and nig...",
       "key_points": [
         "Reported by The Hacker News.",
         "Click the link below to read the complete coverage."
